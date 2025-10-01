@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>First CodeTribe Web App</title>
+  <meta name="description" content="A simple and cool landing page for First CodeTribe" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo">𝙵𝙲</span>
+        <span class="name">First CodeTribe Web App</span>
+      </div>
+      <nav class="links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a class="btn btn-primary" href="#join">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Build, Learn, and Grow</h1>
+          <p>
+            A clean, simple hub for code enthusiasts. Minimal design, maximum focus.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#join">Get Started</a>
+            <a class="btn btn-outline" href="#features">Explore</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="card-badge">Fresh</div>
+          <div class="card-body">
+            <h3>Light & Lively</h3>
+            <p>Soft orange energy. Calm green balance. Simple. Cool.</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-accent" aria-hidden="true"></div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Why you'll like this</h2>
+        <div class="grid-3">
+          <div class="feature">
+            <div class="icon">⚡</div>
+            <h3>Fast</h3>
+            <p>Pure HTML & CSS. Loads instantly. No distractions.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">🎨</div>
+            <h3>Fresh Palette</h3>
+            <p>Light orange and green theme for a modern, friendly feel.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">🧭</div>
+            <h3>Simple UX</h3>
+            <p>Clear sections and smooth spacing keep focus on content.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About First CodeTribe</h2>
+        <p>
+          We keep things minimal so your ideas stand out. This starter page is easy
+          to extend—add your projects, links, or announcements.
+        </p>
+      </div>
+    </section>
+
+    <section id="join" class="cta">
+      <div class="container cta-box">
+        <h2>Ready to join?</h2>
+        <p>Kick off your journey with a clean base that just works.</p>
+        <a class="btn btn-secondary" href="#">Join the Tribe</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand small">
+          <span class="logo">𝙵𝙲</span>
+          <span class="name">First CodeTribe Web App</span>
+        </div>
+        <p class="muted">Sinenhlanhla Magubane | © <span id="year"></span> First CodeTribe Web App. All rights reserved.</p>
+      </div>
+      <nav class="links small">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#join">Join</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
